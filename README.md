@@ -1,5 +1,5 @@
 
-# Simulação de ataque Brute Force FTP Utilizando Medusa
+# 🐍 Simulação de ataque Brute Force FTP Utilizando Medusa 🐍
 
 Repositório desenvolvido como parte da conclusão de um Desafio de Projeto da DIO (Digital Innovation One), com o objetivo de demonstrar, de forma prática e didática, o funcionamento de diferentes técnicas de autenticação e exploração de credenciais em ambientes controlados.
 
@@ -55,7 +55,7 @@ Localize a interface de rede ativa e identifique o endereço apresentado após i
 - medusa -h <host_ou_ip> -U users.txt -P pass.txt -M smbnt -t 2 -T 50
 - smbclient -L //<host_ou_ip> -U msfadmin
 
-## 1. Brute force com automação de tentativas  
+## 🕹️ Brute force com automação de tentativas 
 
 Dentro do Kali Linux, use o comando **ftp <host_ou_ip>** Ele vai pedir o login e a senha para ingressar no sistema, como você ainda não tem conhecimento dessa senha, você vai realizar o brute force
 
@@ -81,7 +81,7 @@ Com a resposta desse comando, em determinado momento o medusa vai acertar o logi
 
 **Observação importante:** o fato desse Repositório se tratar de uma simulação, as wordlists são claramente rasas e extremamente curtas. Em um ambiente real, hackers podem possuir base de dados de logins e senhas gigantescas, contendo milhares e até milhões de possibilidades.
 
-## 2. Brute force em formulário de login web
+## 📋 Brute force em formulário de login web
 
 Pesquise em um navegador **<ip>/dvwa/login.php**. Um site será aberto, pedindo um login e uma senha. Se você tentar acesar com qualquer informação de acesso, o login será negado. Para entender melhor o processo, pressione F12 ou Fn+F12 ou Ctrl+F12, para acessar a área do desenvolvedor. Coloque um login e senha aleatório, e clique em login. Após isso vá em "network" na área do desenvolvedor e lá estará a sua tentativa. Se você estiver pelo chrome, clique na tentativa e vá em "payload", e lá estará o caminho da sua tentativa, por exemplo: 
 
@@ -100,7 +100,7 @@ Então, para descobrir o login e a senha do ip do Metasploitable2 utilize os com
 
 Assim, ele começara as tentativas e a primeira tentativa que der sucesso, é o login e a senha de acesso. 
 
-## 3. Brute Force com password spraying em SMB
+## 🔑 Brute Force com password spraying em SMB
 
 Para esse ataque use os comandos **echo -e "user\nmsfadmin\nservice" > smb_users.txt** e **echo -e "password\n123456\nWelcome123\nmsfadmin" senhas_spray.txt** para criar as wordlists. 
 
@@ -120,7 +120,7 @@ Depois desse comando, a resposta que tiver "ACCOUNT FOUND" é a que detém do lo
 
 -t: quantidade de tentativas paralelas por host.
 
-## Considerações Finais
+## 🖊️ Considerações Finais
 
 A realização deste projeto permitiu compreender, de forma prática, o funcionamento de diferentes técnicas de tentativa de autenticação, além de proporcionar contato com ferramentas utilizadas em atividades de análise de segurança e testes de invasão.
 
@@ -130,7 +130,7 @@ O Medusa demonstrou como a automação pode facilitar a identificação de crede
 
 Aviso: Todo o conteúdo deste repositório possui finalidade exclusivamente educacional. As simulações devem ser realizadas apenas em ambientes próprios, isolados ou com autorização explícita, nunca contra sistemas de terceiros.
 
-## Contato e redes profissionais
+## 🙆‍♂️ Contato e redes profissionais
 
 LinkedIn: [Meu perfil profissional](https://www.linkedin.com/in/cau%C3%A3-bezerra-bessa-3164a7405/)
 
